@@ -1,4 +1,10 @@
-# Practical 10: Create a Mini Project Demonstrating Complete CRUD Operations and Authentication
+# CRUD + Authentication App
+
+A full-stack MERN mini-project demonstrating complete CRUD operations with JWT authentication — register/login, then create, read, update and delete student records behind protected routes.
+
+![CRUD + Authentication app — portfolio card](docs/card-screenshot.png)
+
+> Originally built as a college practical (Practical 10); cleaned up into a presentable portfolio project. Dependencies are **not** tracked in git — run `npm install` in each folder (see [How to Run](#how-to-run)).
 
 ## Aim
 To develop a mini Student Management System using the MERN stack that demonstrates complete CRUD operations and user authentication using JWT.
@@ -22,7 +28,7 @@ To develop a mini Student Management System using the MERN stack that demonstrat
 
 ## Project Structure
 ```
-practical-10-mini-project-crud-auth/
+crud-auth-app/
 ├── backend/
 │   ├── models/
 │   │   ├── User.js
@@ -61,10 +67,10 @@ cd backend
 npm install
 ```
 
-Create `.env` file in backend folder:
+Copy `.env.example` to `.env` in the backend folder and fill in your values:
 ```
 MONGO_URI=mongodb://localhost:27017/student_crud_auth
-JWT_SECRET=myStudentAppSecret123
+JWT_SECRET=change-me-to-a-long-random-secret
 PORT=5000
 ```
 
@@ -311,7 +317,4 @@ For production deployment:
 5. Deploy backend as Web Service, frontend as Static Site (Render/Vercel/Netlify)
 
 ## Conclusion
-The mini project demonstrates how authentication and CRUD operations can be integrated into a complete MERN stack application. JWT provides authentication for protected APIs, while MongoDB and Mongoose manage student data. The project provides practical understanding of frontend-backend communication, REST APIs, database operations, authentication, validation, and error handling.# practical-10-student-crud-auth
-# Atharva2565-glitch-practical-10-mini-project-crud-auth
-# practical-10-mini-project-crud-auth
-# practical-10-mini-project-crud-auth
+The mini project demonstrates how authentication and CRUD operations can be integrated into a complete MERN stack application. JWT provides authentication for protected APIs, while MongoDB and Mongoose manage student data. The project provides practical understanding of frontend-backend communication, REST APIs, database operations, authentication, validation, and error handling.
