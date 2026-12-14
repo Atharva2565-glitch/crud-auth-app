@@ -4,6 +4,8 @@ A full-stack MERN mini-project demonstrating complete CRUD operations with JWT a
 
 ![CRUD + Authentication app — portfolio card](docs/card-screenshot.png)
 
+**Live demo:** https://crud-auth-app.onrender.com/
+
 > Originally built as a college practical (Practical 10); cleaned up into a presentable portfolio project. Dependencies are **not** tracked in git — run `npm install` in each folder (see [How to Run](#how-to-run)).
 
 ## Aim
